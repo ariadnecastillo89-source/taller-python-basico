@@ -1,10 +1,10 @@
 # 🐍 Taller Práctico de Python Básico (ITM)
 
-<img src="https://shields.io" alt="Python">
-<img src="https://shields.io" alt="Google Colab">
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 Resolución completa de los **25 ejercicios prácticos de Fundamentos de Programación en Python**, desarrollados para el taller práctico del **Instituto Tecnológico Metropolitano (ITM)** utilizando Google Colaboratory.
+
 
 ## 📋 Información General
 * **Institución:** ITM (Instituto Tecnológico Metropolitano)
