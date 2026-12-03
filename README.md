@@ -10,7 +10,9 @@ Resolución completa de los **25 ejercicios prácticos de Fundamentos de Program
 * **Institución:** ITM (Instituto Tecnológico Metropolitano)
 * **Área:** Fundamentos de Programación
 * **Archivo principal:** `Taller_python.py`
+* **Fecha de realización:** 6 de julio de 2026
 * **Autora:** Ariadne Castillo
+
 
 ## 📚 Estructura del Taller (25 Ejercicios)
 
