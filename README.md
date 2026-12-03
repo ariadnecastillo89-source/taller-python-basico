@@ -4,7 +4,6 @@
 <img src="https://shields.io" alt="Google Colab">
 
 
-
 Resolución completa de los **25 ejercicios prácticos de Fundamentos de Programación en Python**, desarrollados para el taller práctico del **Instituto Tecnológico Metropolitano (ITM)** utilizando Google Colaboratory.
 
 ## 📋 Información General
